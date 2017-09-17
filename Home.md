@@ -44,6 +44,8 @@ CHIP Xor {
     Or(a=andone ,b=andtwo ,out=out);
 }
 
+![Xor閘](https://upload.wikimedia.org/wikipedia/commons/3/3f/Overzicht_XOR.jpg)
+
 CHIP Mux {
 
     IN a, b, sel;
@@ -57,6 +59,8 @@ CHIP Mux {
     Or(a=x ,b=y ,out=out);
 }
 
+![Mux](https://market.cloud.edu.tw/content/vocation/control/tp_nh/logic/ch8/ch8/p19-4.gif)
+
 CHIP DMux {
 
     IN in, sel;
@@ -68,5 +72,7 @@ CHIP DMux {
     And(a=in ,b=s ,out=a);
     And(a=in ,b=sel ,out=b);
 }
+
+![DMux](https://market.cloud.edu.tw/content/vocation/control/tp_nh/logic/ch8/ch8/p22-3.gif)
 
 
