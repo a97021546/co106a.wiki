@@ -44,7 +44,6 @@ CHIP Xor {
     Or(a=andone ,b=andtwo ,out=out);
 }
 
-![Xor閘](https://upload.wikimedia.org/wikipedia/commons/3/3f/Overzicht_XOR.jpg)
 
 CHIP Mux {
 
