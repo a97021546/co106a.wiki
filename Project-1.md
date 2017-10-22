@@ -265,21 +265,3 @@ CHIP FullAdder {
     Xor(a=a ,b=b ,out=out5);
     Xor(a=out5 ,b=c ,out=sum);
 }
-
-CHIP Add16 {
-    IN a[16], b[16];
-    OUT out[16];
-
-    PARTS:
-   // Put you code here:
-   FullAdder(a=a[0] ,b=b[0] ,sum=out[0] ,carry=c1);
-
-CHIP Inc16 {
-    IN in[16];
-    OUT out[16];
-
-    PARTS:
-   // Put you code here:
-   Add16(a=in ,b[0]=true ,out=out);
-}
-
